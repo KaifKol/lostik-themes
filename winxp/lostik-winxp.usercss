@@ -1,0 +1,187 @@
+/* ==UserStyle==
+@name           lostik.net — Windows XP
+@namespace      github.com/openstyles/stylus
+@version        1.5.1
+@description    Windows XP theme for lostik.net (не применяется на /u/ профилях)
+@author         kaifkol
+==/UserStyle== */
+
+@-moz-document regexp("^https://lostik\\.net/(?!u(/|$)).*$") {
+
+:root {
+  --xp-bg-img: url("https://files.catbox.moe/srlbzh.jpg");
+  --xp-sky-top: #2f6fd6;
+  --xp-sky-bottom: #9bc2ee;
+  --xp-hill: #4c8b2f;
+  --xp-hill-2: #7ab648;
+  --xp-luna: #0a246a;      
+  --xp-luna-2: #3a6ea5;
+  --xp-luna-3: #4a90d9;    
+  --xp-face: #ece9d8;      
+  --xp-pressed: #d4d0c8;
+}
+:root[data-theme="light"],
+:root[data-theme="dark"] {
+  --color-paper: #f2f1ea !important;
+  --color-paper-2: #ece9d8 !important;   
+  --color-paper-3: #d4d0c8 !important;
+  --color-ink: #1a1a1a !important;
+  --color-ink-2: #333 !important;
+  --color-muted: #5a5a4a !important;
+  --color-rule: #a5a58f !important;
+  --color-field: #7a96df !important;
+  --color-accent: #0a246a !important;    
+  --color-accent-hover: #1c3f94 !important;
+  --color-accent-ink: #fff !important;
+  --color-control: #3a6ea5 !important;
+  --color-control-hover: #4a90d9 !important;
+  --color-heading-ink: #1a3c7a !important;
+  --color-mast: #0a246a !important;      
+  --color-heading: #e6e4d8 !important;
+  --color-selected: #316ac5 !important;  
+  --color-focus: #316ac5 !important;
+  --color-focus-shadow: #316ac555 !important;
+  --color-online: #2f8a3f !important;
+  --color-error: #c00000 !important;
+  --color-error-paper: #fbeaea !important;
+  --color-error-rule: #d98a8a !important;
+  --color-disabled: #8a8a7a !important;
+  --color-disabled-paper: #e4e2d6 !important;
+  --avatar-paper: #d4d0c8 !important;
+  --avatar-ink: #0a246a !important;
+  --color-warning-paper: #fdf3d7 !important;
+  --color-warning-ink: #9a6a00 !important;
+  --color-warning-rule: #c8a34a !important;
+  --color-notice-paper: #ece9d8 !important;
+  --color-shadow: #0003 !important;
+  --color-backdrop: #002a8059 !important;
+  --color-badge: #316ac5 !important;
+  --color-badge-ink: #fff !important;
+  color-scheme: light !important;
+}
+
+:root[data-theme="light"] body,
+:root[data-theme="dark"] body {
+  background:
+    var(--xp-bg-img, none) center / cover no-repeat fixed,
+    linear-gradient(180deg,
+      var(--xp-sky-top) 0%,
+      #5f9ad8 40%,
+      var(--xp-sky-bottom) 62%,
+      var(--xp-hill-2) 63%,
+      var(--xp-hill) 82%,
+      #3a6b24 100%
+    ) fixed !important;
+}
+
+:root .site-body,
+:root .panel {
+  background: rgba(236, 233, 216, 0.96) !important;
+  border: 1px solid #7a96df !important;
+  border-radius: 8px !important;
+  box-shadow: 2px 3px 12px rgba(0, 0, 40, 0.35) !important;
+}
+
+:root .site-header {
+  background: linear-gradient(180deg, #4a90d9 0%, #3a6ea5 45%, #0a246a 100%) !important;
+  border-bottom: 2px solid #e68b2c !important; 
+  box-shadow: 0 2px 8px rgba(0, 0, 40, 0.4) !important;
+}
+:root .site-header .wordmark,
+:root .site-header a {
+  color: #fff !important;
+  text-shadow: 1px 1px 2px rgba(0, 0, 40, 0.7) !important;
+}
+:root .sidebar {
+  background: linear-gradient(180deg, #4a90d9 0%, #3a6ea5 60%, #0a246a 100%) !important;
+  border-radius: 0 8px 0 0 !important;
+}
+:root .sidebar .side-nav a,
+:root .sidebar .side-nav .text-button {
+  color: #fff !important;
+  text-shadow: 1px 1px 1px rgba(0, 0, 40, 0.6) !important;
+}
+:root .sidebar .side-nav .active {
+  background: linear-gradient(90deg, #316ac5, #4a90d9) !important;
+  border-radius: 4px !important;
+}
+
+:root .button {
+  min-height: 28px !important;
+  background: linear-gradient(180deg, #fff 0%, #ece9d8 45%, #d4d0c8 90%) !important;
+  border: 1px solid #7a96df !important;
+  border-radius: 4px !important;
+  color: #1a1a1a !important;
+  box-shadow: inset 1px 1px 0 #fff, 1px 1px 2px rgba(0, 0, 40, 0.25) !important;
+  transition: none !important;
+}
+:root .button:hover {
+  background: linear-gradient(180deg, #fffefd 0%, #f3f1e2 45%, #dedacb 90%) !important;
+  border-color: #e68b2c !important; 
+  box-shadow: inset 1px 1px 0 #fff, 0 0 6px #e68b2c99 !important;
+}
+:root .button:active {
+  background: var(--xp-pressed) !important;
+  box-shadow: inset 1px 1px 3px rgba(0, 0, 40, 0.3) !important;
+}
+
+:root .button.primary {
+  background: linear-gradient(180deg, #7cb2ef 0%, #3a6ea5 50%, #2a548a 100%) !important;
+  border: 1px solid #0a246a !important;
+  color: #fff !important;
+  text-shadow: 1px 1px 1px rgba(0, 0, 40, 0.5) !important;
+  border-radius: 4px !important;
+}
+:root .button.primary:hover {
+  background: linear-gradient(180deg, #9cc6f5 0%, #4a90d9 50%, #3a6ea5 100%) !important;
+  box-shadow: 0 0 8px #4a90d9aa !important;
+  color: #fff !important;
+}
+
+:root input:not([type="checkbox"]):not([type="radio"]),
+:root textarea,
+:root select {
+  background: #fff !important;
+  color: #1a1a1a !important;
+  border: 1px solid #7a96df !important;
+}
+:root input::placeholder,
+:root textarea::placeholder {
+  color: #9a9a8a !important;
+}
+
+:root a {
+  color: #1c3f94 !important;
+}
+:root a:hover {
+  color: #e68b2c !important;
+  text-decoration: underline !important;
+}
+:root ::selection {
+  background: #316ac5 !important;
+  color: #fff !important;
+}
+
+:root ::-webkit-scrollbar { width: 16px; height: 16px; }
+:root ::-webkit-scrollbar-track {
+  background: linear-gradient(90deg, #f0eee4, #d8d5c8) !important;
+  border-left: 1px solid #a5a58f;
+}
+:root ::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #7cb2ef 0%, #3a6ea5 100%) !important;
+  border: 1px solid #0a246a !important;
+  border-radius: 2px !important;
+}
+:root ::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #9cc6f5 0%, #4a90d9 100%) !important;
+}
+
+:root .site-footer {
+  background: linear-gradient(180deg, #3a6ea5, #0a246a) !important;
+  border-top: 2px solid #e68b2c !important;
+  color: #dce6f5 !important;
+}
+:root .site-footer a {
+  color: #dce6f5 !important;
+}
+}

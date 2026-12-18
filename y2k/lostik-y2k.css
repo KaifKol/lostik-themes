@@ -1,0 +1,195 @@
+:root {
+  --y2k-silver: #d4d0c8;        
+  --y2k-silver-2: #e8e6e0;
+  --y2k-dark: #808080;
+  --y2k-darker: #404040;
+  --y2k-white: #f5f4f0;
+  --y2k-link: #0000ee;          
+  --y2k-visited: #551a8b;       
+  --y2k-head: #e6e3dc;
+  --y2k-text: #1a1a1a;
+}
+:root[data-theme="light"],
+:root[data-theme="dark"] {
+  --color-paper: var(--y2k-silver) !important;
+  --color-paper-2: var(--y2k-white) !important;
+  --color-paper-3: var(--y2k-head) !important;
+  --color-ink: var(--y2k-text) !important;
+  --color-ink-2: #3a3a3a !important;
+  --color-muted: #6a6a6a !important;
+  --color-rule: #a0a0a0 !important;
+  --color-field: #7a7a7a !important;
+  --color-accent: var(--y2k-link) !important;
+  --color-accent-hover: var(--y2k-visited) !important;
+  --color-accent-ink: #fff !important;
+  --color-control: #4a6a9a !important;
+  --color-control-hover: #5a7aaa !important;
+  --color-heading-ink: #2a2a2a !important;
+  --color-mast: var(--y2k-silver) !important;
+  --color-heading: var(--y2k-head) !important;
+  --color-selected: #c8d4e8 !important;
+  --color-focus: #4a6a9a !important;
+  --color-focus-shadow: transparent !important;
+  --color-online: #2f8a3f !important;
+  --color-error: #b02020 !important;
+  --color-error-paper: #f0e0e0 !important;
+  --color-error-rule: #c08080 !important;
+  --color-disabled: #909090 !important;
+  --color-disabled-paper: #d8d5cc !important;
+  --avatar-paper: var(--y2k-head) !important;
+  --avatar-ink: #4a4a4a !important;
+  --color-warning-paper: #f0ead8 !important;
+  --color-warning-ink: #8a6a20 !important;
+  --color-warning-rule: #b0a060 !important;
+  --color-notice-paper: var(--y2k-white) !important;
+  --color-shadow: #0004 !important;
+  --color-backdrop: #40404090 !important;
+  --color-badge: #808080 !important;
+  --color-badge-ink: #fff !important;
+  color-scheme: light !important;
+}
+
+:root body {
+  background: var(--y2k-silver) !important;
+  font-family: Tahoma, Verdana, Geneva, sans-serif !important;
+}
+
+:root .site-header {
+  background: linear-gradient(180deg, var(--y2k-silver-2), var(--y2k-silver) 50%, #c8c4bc 100%) !important;
+  border-bottom: 1px solid #fff !important;
+  box-shadow: 0 1px 0 var(--y2k-darker) !important;
+}
+:root .site-header .wordmark {
+  color: var(--y2k-text) !important;
+  font-family: Tahoma, sans-serif !important;
+  font-weight: 700 !important;
+  text-shadow: 1px 1px 0 #fff !important;
+}
+:root .site-header a {
+  color: var(--y2k-link) !important;
+  text-decoration: underline !important;
+}
+
+:root .sidebar {
+  background: var(--y2k-silver) !important;
+  border-right: 1px solid var(--y2k-darker) !important;
+}
+:root .sidebar .side-nav .active {
+  background: var(--y2k-head) !important;
+  border-left: none !important;
+  box-shadow: inset 2px 2px 2px #0002 !important;
+  color: var(--y2k-text) !important;
+  font-weight: 700 !important;
+}
+
+:root .panel {
+  background: var(--y2k-white) !important;
+  border: 1px solid var(--y2k-darker) !important;
+  box-shadow: inset 1px 1px 0 #fff, 1px 1px 0 #fff inset !important;
+  border-radius: 0 !important;
+}
+:root .panel-heading {
+  background: linear-gradient(180deg, #f0eee8, var(--y2k-head) 60%, #d8d4cc 100%) !important;
+  border-bottom: 1px solid var(--y2k-darker) !important;
+  color: var(--y2k-text) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+:root .button {
+  background: var(--y2k-silver) !important;
+  border: 1px solid !important;
+  border-color: #fff var(--y2k-darker) var(--y2k-darker) #fff !important;
+  border-radius: 0 !important;
+  color: var(--y2k-text) !important;
+  font-family: Tahoma, sans-serif !important;
+  box-shadow: none !important;
+  transition: none !important;
+}
+:root .button:hover {
+  background: var(--y2k-silver-2) !important;
+  border-color: #fff var(--y2k-darker) var(--y2k-darker) #fff !important;
+  color: var(--y2k-text) !important;
+}
+:root .button:active {
+  border-color: var(--y2k-darker) #fff #fff var(--y2k-darker) !important;
+  background: #ccc8c0 !important;
+}
+:root .button.primary {
+  background: linear-gradient(180deg, #7a9ac8, #4a6a9a 60%, #3a5a8a 100%) !important;
+  border-color: #fff #2a4a7a #2a4a7a #fff !important;
+  color: #fff !important;
+  font-weight: 700 !important;
+}
+:root .button.primary:hover {
+  background: linear-gradient(180deg, #8aaad8, #5a7aaa 60%, #4a6a9a 100%) !important;
+  color: #fff !important;
+}
+
+:root input:not([type="checkbox"]):not([type="radio"]),
+:root textarea,
+:root select {
+  background: #fff !important;
+  color: #1a1a1a !important;
+  border: 1px solid !important;
+  border-color: var(--y2k-darker) #fff #fff var(--y2k-darker) !important;
+  border-radius: 0 !important;
+  font-family: Tahoma, sans-serif !important;
+}
+:root input:focus,
+:root textarea:focus {
+  outline: 1px dotted var(--y2k-text) !important;
+  outline-offset: -3px !important;
+  box-shadow: none !important;
+}
+:root input::placeholder,
+:root textarea::placeholder {
+  color: #909090 !important;
+}
+
+:root a {
+  color: var(--y2k-link) !important;
+  text-decoration: underline !important;
+}
+:root a:hover {
+  color: var(--y2k-visited) !important;
+  text-decoration: underline !important;
+}
+:root ::selection {
+  background: #316ac5 !important;
+  color: #fff !important;
+}
+
+:root ::-webkit-scrollbar { width: 16px; height: 16px; }
+:root ::-webkit-scrollbar-track {
+  background: #c8c4bc !important;
+  border-left: 1px solid var(--y2k-darker) !important;
+}
+:root ::-webkit-scrollbar-thumb {
+  background: var(--y2k-silver) !important;
+  border: 1px solid !important;
+  border-color: #fff var(--y2k-darker) var(--y2k-darker) #fff !important;
+  border-radius: 0 !important;
+}
+:root ::-webkit-scrollbar-thumb:hover { background: var(--y2k-silver-2) !important; }
+
+:root .site-footer {
+  background: var(--y2k-silver) !important;
+  border-top: 1px solid #fff !important;
+  box-shadow: 0 -1px 0 var(--y2k-darker) !important;
+}
+:root .site-footer a { color: var(--y2k-link) !important; }
+
+:root .post-item,
+:root [class*="PostItem"] {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+:root * {
+  border-radius: 0 !important;
+}
+
+:root .site-footer {
+  color: #2a2a2a !important;
+}

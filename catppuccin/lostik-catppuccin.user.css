@@ -1,0 +1,160 @@
+/* ==UserStyle==
+@name         lostik.net — Catppuccin
+@namespace    catppuccin-lostik
+@version      1.5.0
+@description  Catppuccin theme for lostik.net (Macchiato for light theme, Mocha for dark theme; профили не трогает)
+@author       kaifkol
+@license      MIT
+@preprocessor stylus
+==/UserStyle== */
+
+@-moz-document regexp("^https://lostik\\.net/(?!u(/|$)).*$") {
+
+:root[data-theme="light"] {
+  --color-paper: #24273a;
+  --color-paper-2: #1e2030;
+  --color-paper-3: #363a4f;
+  --color-ink: #cad3f5;
+  --color-ink-2: #b8c0e0;
+  --color-muted: #a5adcb;
+  --color-rule: #494d64;
+  --color-field: #939ab7;
+  --color-accent: #cba6f7;
+  --color-accent-hover: #f5c2e7;
+  --color-accent-ink: #1e2030;
+  --color-control: #89b4fa;
+  --color-control-hover: #b6c6f7;
+  --color-heading-ink: #b8c0e0;
+  --color-mast: #181926;
+  --color-heading: #414559;
+  --color-selected: #494d64;
+  --color-focus: #cba6f7;
+  --color-focus-shadow: #cba6f755;
+  --color-online: #a6e3a1;
+  --color-error: #f38ba8;
+  --color-error-paper: #4a3243;
+  --color-error-rule: #a16965;
+  --color-disabled: #737994;
+  --color-disabled-paper: #363a4f;
+  --avatar-paper: #363a4f;
+  --avatar-ink: #f5c2e7;
+  --color-warning-paper: #41373a;
+  --color-warning-ink: #fab387;
+  --color-warning-rule: #8a7254;
+  --color-notice-paper: #1e2030;
+  --color-shadow: #0006;
+  --color-backdrop: #080714c8;
+  --color-badge: #494d64;
+  --color-badge-ink: #cad3f5;
+  color-scheme: dark;
+}
+
+:root[data-theme="dark"] {
+  --color-paper: #1e1e2e;
+  --color-paper-2: #181825;
+  --color-paper-3: #313244;
+  --color-ink: #cdd6f4;
+  --color-ink-2: #bac2de;
+  --color-muted: #a6adc8;
+  --color-rule: #45475a;
+  --color-field: #9399b2;
+  --color-accent: #cba6f7;
+  --color-accent-hover: #f5c2e7;
+  --color-accent-ink: #11111b;
+  --color-control: #cba6f7;
+  --color-control-hover: #f5c2e7;
+  --color-heading-ink: #bac2de;
+  --color-mast: #11111b;
+  --color-heading: #45475a;
+  --color-selected: #585b70;
+  --color-focus: #cba6f7;
+  --color-focus-shadow: #cba6f755;
+  --color-online: #a6e3a1;
+  --color-error: #f38ba8;
+  --color-error-paper: #3b2d3e;
+  --color-error-rule: #a16965;
+  --color-disabled: #6c7086;
+  --color-disabled-paper: #313244;
+  --avatar-paper: #313244;
+  --avatar-ink: #f5c2e7;
+  --color-warning-paper: #3e3434;
+  --color-warning-ink: #fab387;
+  --color-warning-rule: #8a7254;
+  --color-notice-paper: #181825;
+  --color-shadow: #0007;
+  --color-backdrop: #06060ac8;
+  --color-badge: #45475a;
+  --color-badge-ink: #cdd6f4;
+  color-scheme: dark;
+}
+
+:root {
+  --color-brand-mark: #cba6f7;
+}
+
+:root ::selection {
+  background: #cba6f7;
+  color: #11111b;
+}
+
+:root a:hover {
+  color: #f5c2e7;
+}
+
+:root input::placeholder,
+:root textarea::placeholder {
+  color: #6c7086;
+  opacity: 1;
+}
+
+:root ::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+:root ::-webkit-scrollbar-thumb {
+  background: #45475a;
+  border-radius: 5px;
+}
+
+:root ::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+:root .button {
+  color: var(--color-accent);
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+:root .button:hover {
+  background: var(--color-heading);
+}
+
+:root .button.primary {
+  color: #11111b;
+}
+
+:root .button.primary:hover {
+  color: #11111b;
+}
+
+:root .picker-tabs [aria-pressed="true"] {
+  color: #1e1e2e;
+}
+
+:root .screen[class*="svelte"] {
+  background: #11111b;
+}
+
+:root .nsfw-cover[class*="svelte"]:not(.open) button {
+  background: #11111bd1;
+}
+
+:root input,
+:root textarea,
+:root select {
+  background: var(--color-paper-2);
+  color: var(--color-ink);
+  border-color: var(--color-rule);
+}
+}

@@ -1,0 +1,293 @@
+:root {
+  --w7-blue: #2b7cd3;
+  --w7-blue-deep: #1a5fb0;
+  --w7-blue-light: #a9d9f5;
+  --w7-text: #14293a;
+  --w7-muted: #5a7689;
+  --w7-glass: rgba(225, 242, 252, 0.72);
+}
+
+:root[data-theme="light"],
+:root[data-theme="dark"] {
+  --color-paper: #dceef9 !important;
+  --color-paper-2: rgba(250, 253, 255, 0.9) !important;
+  --color-paper-3: rgba(198, 226, 242, 0.85) !important;
+  --color-ink: var(--w7-text) !important;
+  --color-ink-2: #2b4a60 !important;
+  --color-muted: var(--w7-muted) !important;
+  --color-rule: rgba(120, 160, 190, 0.55) !important;
+  --color-field: #7ea8c4 !important;
+  --color-accent: var(--w7-blue) !important;
+  --color-accent-hover: var(--w7-blue-deep) !important;
+  --color-accent-ink: #fff !important;
+  --color-control: var(--w7-blue) !important;
+  --color-control-hover: #1f6cc0 !important;
+  --color-heading-ink: #1c3a50 !important;
+  --color-mast: rgba(214, 236, 249, 0.85) !important;
+  --color-heading: rgba(180, 214, 236, 0.75) !important;
+  --color-selected: #cde8fa !important;
+  --color-focus: var(--w7-blue) !important;
+  --color-focus-shadow: rgba(43, 124, 211, 0.35) !important;
+  --color-online: #3a9a48 !important;
+  --color-error: #c03030 !important;
+  --color-error-paper: #fdecea !important;
+  --color-error-rule: #d99a94 !important;
+  --color-disabled: #8ba3b4 !important;
+  --color-disabled-paper: #d3e2eb !important;
+  --avatar-paper: #c2ddec !important;
+  --avatar-ink: #2b4a60 !important;
+  --color-warning-paper: #fdf6dc !important;
+  --color-warning-ink: #7a6210 !important;
+  --color-warning-rule: #c9b060 !important;
+  --color-notice-paper: rgba(250, 253, 255, 0.85) !important;
+  --color-shadow: rgba(40, 80, 110, 0.35) !important;
+  --color-backdrop: rgba(20, 50, 75, 0.45) !important;
+  --color-badge: #6399c7 !important;
+  --color-badge-ink: #fff !important;
+  color-scheme: light !important;
+}
+
+:root * {
+  font-family: "Segoe UI", Tahoma, "Trebuchet MS", sans-serif !important;
+}
+
+:root body {
+  background:
+    radial-gradient(ellipse 70% 50% at 50% 108%,
+      rgba(255, 255, 255, 0.65) 0%, rgba(190, 225, 245, 0.25) 45%, transparent 72%),
+    radial-gradient(ellipse 55% 45% at 85% 8%,
+      rgba(255, 255, 255, 0.5) 0%, transparent 70%),
+    linear-gradient(168deg, #8fc1e3 0%, #b8dcf2 35%, #d9eefb 65%, #a8d0ea 100%) !important;
+  background-attachment: fixed !important;
+}
+
+:root .site-header {
+  background:
+    linear-gradient(180deg,
+      rgba(255,255,255,0.65) 0%,
+      rgba(255,255,255,0.2) 48%,
+      rgba(255,255,255,0.05) 52%,
+      rgba(255,255,255,0.25) 100%),
+    rgba(190, 224, 245, 0.62) !important;
+  border-bottom: 1px solid rgba(110, 160, 195, 0.65) !important;
+  box-shadow: 0 2px 8px rgba(40, 80, 110, 0.22) !important;
+  backdrop-filter: blur(14px) saturate(130%) !important;
+  -webkit-backdrop-filter: blur(14px) saturate(130%) !important;
+}
+
+:root .site-header .wordmark {
+  color: #12354e !important;
+  font-weight: 600 !important;
+  text-shadow: 0 1px 0 rgba(255,255,255,0.8) !important;
+}
+
+:root .site-header a {
+  color: #1f5f8f !important;
+}
+
+:root .site-header a:hover {
+  color: var(--w7-blue-deep) !important;
+}
+
+:root .sidebar {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.35), rgba(255,255,255,0.12)),
+    rgba(196, 226, 244, 0.55) !important;
+  border-right: 1px solid rgba(110, 160, 195, 0.55) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+}
+
+:root .sidebar .side-nav a,
+:root .sidebar .side-nav .text-button {
+  color: #1f4660 !important;
+}
+
+:root .sidebar .side-nav .active {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.5), rgba(255,255,255,0.08) 50%),
+    rgba(43, 124, 211, 0.75) !important;
+  border-radius: 4px !important;
+  border-left: none !important;
+  color: #fff !important;
+  box-shadow: 0 1px 0 rgba(255,255,255,0.45) inset !important;
+}
+
+:root .panel {
+  background:
+    linear-gradient(180deg,
+      rgba(255,255,255,0.78) 0%,
+      rgba(255,255,255,0.5) 42%,
+      rgba(255,255,255,0.42) 43%,
+      rgba(255,255,255,0.55) 100%),
+    rgba(222, 240, 252, 0.55) !important;
+  border: 1px solid rgba(120, 165, 195, 0.7) !important;
+  border-radius: 5px !important;
+  box-shadow:
+    0 1px 0 rgba(255,255,255,0.85) inset,
+    0 2px 10px rgba(40, 80, 110, 0.22) !important;
+  backdrop-filter: blur(14px) saturate(130%) !important;
+  -webkit-backdrop-filter: blur(14px) saturate(130%) !important;
+}
+
+:root .panel-heading {
+  background: linear-gradient(180deg, rgba(240, 248, 255, 0.9), rgba(196, 224, 242, 0.75)) !important;
+  border-bottom: 1px solid rgba(120, 160, 190, 0.55) !important;
+  border-radius: 4px 4px 0 0 !important;
+  color: #1c3a50 !important;
+  font-weight: 600 !important;
+}
+
+:root .button {
+  background:
+    linear-gradient(180deg,
+      rgba(255,255,255,0.85) 0%,
+      rgba(255,255,255,0.4) 48%,
+      rgba(255,255,255,0.05) 52%,
+      rgba(255,255,255,0.2) 100%),
+    linear-gradient(180deg, #9cc8ee 0%, #6aa7dd 55%, #4f92d0 100%) !important;
+  border: 1px solid #3f7bb5 !important;
+  border-radius: 4px !important;
+  color: #10314d !important;
+  text-shadow: 0 1px 0 rgba(255,255,255,0.5) !important;
+  box-shadow: 0 1px 0 rgba(255,255,255,0.6) inset, 0 1px 2px rgba(40,80,110,0.25) !important;
+  backdrop-filter: blur(6px) !important;
+  -webkit-backdrop-filter: blur(6px) !important;
+  transition: border-color 0.15s ease, background 0.15s ease !important;
+}
+
+:root .button:hover {
+  background:
+    linear-gradient(180deg,
+      rgba(255,255,255,0.9) 0%,
+      rgba(255,255,255,0.45) 48%,
+      rgba(255,255,255,0.07) 52%,
+      rgba(255,255,255,0.25) 100%),
+    linear-gradient(180deg, #a8d2f2 0%, #78b2e4 55%, #5c9cd8 100%) !important;
+  border-color: #2b7cd3 !important;
+}
+
+:root .button:active {
+  background: linear-gradient(180deg, #4f92d0 0%, #6aa7dd 100%) !important;
+  box-shadow: 0 1px 3px rgba(20,50,75,0.35) inset !important;
+}
+
+:root .button.primary {
+  background:
+    linear-gradient(180deg,
+      rgba(255,255,255,0.8) 0%,
+      rgba(255,255,255,0.35) 48%,
+      rgba(255,255,255,0.05) 52%,
+      rgba(255,255,255,0.2) 100%),
+    linear-gradient(180deg, #5b9fe0 0%, #2b7cd3 55%, #1a5fb0 100%) !important;
+  border-color: #17549c !important;
+  color: #fff !important;
+  text-shadow: 0 1px 0 rgba(10,40,70,0.55) !important;
+}
+
+:root .button.primary:hover {
+  background:
+    linear-gradient(180deg,
+      rgba(255,255,255,0.85) 0%,
+      rgba(255,255,255,0.4) 48%,
+      rgba(255,255,255,0.07) 52%,
+      rgba(255,255,255,0.25) 100%),
+    linear-gradient(180deg, #6aace6 0%, #3489dc 55%, #1f6cc0 100%) !important;
+}
+
+:root input:not([type="checkbox"]):not([type="radio"]),
+:root textarea,
+:root select {
+  background: rgba(255, 255, 255, 0.92) !important;
+  color: var(--w7-text) !important;
+  border: 1px solid #8fb0c6 !important;
+  border-radius: 3px !important;
+  box-shadow: 0 1px 2px rgba(40,80,110,0.18) inset !important;
+}
+
+:root input:focus,
+:root textarea:focus {
+  border-color: var(--w7-blue) !important;
+  box-shadow: 0 0 0 2px rgba(43, 124, 211, 0.25), 0 1px 2px rgba(40,80,110,0.18) inset !important;
+  outline: none !important;
+}
+
+:root input::placeholder,
+:root textarea::placeholder {
+  color: #8aa4b6 !important;
+}
+
+:root a {
+  color: var(--w7-blue) !important;
+  text-decoration: none !important;
+}
+
+:root a:hover {
+  color: var(--w7-blue-deep) !important;
+  text-decoration: underline !important;
+}
+
+:root ::selection {
+  background: #a9d4f2 !important;
+  color: #10314d !important;
+}
+
+:root ::-webkit-scrollbar { width: 14px; height: 14px; }
+:root ::-webkit-scrollbar-track {
+  background: rgba(225, 240, 250, 0.6) !important;
+}
+:root ::-webkit-scrollbar-thumb {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.1) 50%, rgba(255,255,255,0.25)),
+    #8fb8d8 !important;
+  border: 1px solid #6f9cc0 !important;
+  border-radius: 4px !important;
+}
+:root ::-webkit-scrollbar-thumb:hover {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.65), rgba(255,255,255,0.12) 50%, rgba(255,255,255,0.28)),
+    #7aa9cf !important;
+}
+
+:root .site-footer {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.4), rgba(255,255,255,0.15)),
+    rgba(196, 226, 244, 0.6) !important;
+  border-top: 1px solid rgba(110, 160, 195, 0.55) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+}
+
+:root .site-footer a { color: #1f5f8f !important; }
+
+:root {
+  --w7-blue: #1a5fb0;
+  --w7-blue-deep: #12457f;
+}
+
+:root .button.primary {
+  background:
+    linear-gradient(180deg,
+      rgba(255,255,255,0.8) 0%,
+      rgba(255,255,255,0.35) 48%,
+      rgba(255,255,255,0.05) 52%,
+      rgba(255,255,255,0.2) 100%),
+    linear-gradient(180deg, #3f86cf 0%, #1a5fb0 55%, #12457f 100%) !important;
+}
+
+:root .button.primary:hover {
+  background:
+    linear-gradient(180deg,
+      rgba(255,255,255,0.85) 0%,
+      rgba(255,255,255,0.4) 48%,
+      rgba(255,255,255,0.07) 52%,
+      rgba(255,255,255,0.25) 100%),
+    linear-gradient(180deg, #4f93d8 0%, #1f6cc0 55%, #16529a 100%) !important;
+}
+
+:root .sidebar .side-nav .active {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.5), rgba(255,255,255,0.08) 50%),
+    rgba(26, 95, 176, 0.9) !important;
+  color: #fff !important;
+}

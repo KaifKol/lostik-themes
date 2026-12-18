@@ -1,0 +1,338 @@
+/* ==UserStyle==
+@name           lostik.net — Windows 98
+@namespace      github.com/openstyles/stylus
+@version        1.4.1
+@description    Windows 98 theme for lostik.net (не применяется на /u/ профилях)
+@author         kaifkol
+==/UserStyle== */
+
+@-moz-document regexp("^https://lostik\\.net/(?!u(/|$)).*$") {
+
+:root {
+  --w98-face: #c0c0c0;
+  --w98-light: #dfdfdf;
+  --w98-white: #fff;
+  --w98-dark: #808080;
+  --w98-darker: #000;
+  --w98-navy: #000080;
+  --w98-teal: #008080;
+  --w98-text: #000;
+}
+
+:root[data-theme="light"],
+:root[data-theme="dark"] {
+  --color-paper: var(--w98-face) !important;
+  --color-paper-2: var(--w98-light) !important;
+  --color-paper-3: #b0b0b0 !important;
+  --color-ink: var(--w98-text) !important;
+  --color-ink-2: #000 !important;
+  --color-muted: #404040 !important;
+  --color-rule: var(--w98-dark) !important;
+  --color-field: var(--w98-dark) !important;
+  --color-accent: var(--w98-navy) !important;
+  --color-accent-hover: #0000c0 !important;
+  --color-accent-ink: #fff !important;
+  --color-control: var(--w98-dark) !important;
+  --color-control-hover: #909090 !important;
+  --color-heading-ink: #fff !important;
+  --color-mast: var(--w98-navy) !important;
+  --color-heading: var(--w98-face) !important;
+  --color-selected: #a8b8e0 !important;
+  --color-focus: #000 !important;
+  --color-focus-shadow: transparent !important;
+  --color-online: #008000 !important;
+  --color-error: #c00000 !important;
+  --color-error-paper: #f0d0d0 !important;
+  --color-error-rule: var(--w98-dark) !important;
+  --color-disabled: var(--w98-dark) !important;
+  --color-disabled-paper: var(--w98-face) !important;
+  --avatar-paper: var(--w98-face) !important;
+  --avatar-ink: #000 !important;
+  --color-warning-paper: #ffffe0 !important;
+  --color-warning-ink: #000 !important;
+  --color-warning-rule: var(--w98-dark) !important;
+  --color-notice-paper: var(--w98-light) !important;
+  --color-shadow: #0006 !important;
+  --color-backdrop: #00000080 !important;
+  --color-badge: var(--w98-navy) !important;
+  --color-badge-ink: #fff !important;
+  color-scheme: light !important;
+}
+
+:root * {
+  font-family: "MS Sans Serif", "Microsoft Sans Serif", Tahoma, sans-serif !important;
+  font-size: 12px;
+}
+
+:root body {
+  background: var(--w98-teal) !important;
+}
+
+:root .site-header {
+  background: var(--w98-navy) !important;
+  border-bottom: 2px solid !important;
+  border-color: var(--w98-light) var(--w98-dark) var(--w98-dark) var(--w98-light) !important;
+  box-shadow: none !important;
+}
+
+:root .site-header .wordmark {
+  color: #fff !important;
+  font-weight: 700 !important;
+  text-shadow: none !important;
+}
+
+:root .site-header a { color: #fff !important; text-decoration: none !important; }
+
+:root .sidebar {
+  background: var(--w98-face) !important;
+  border-right: 1px solid var(--w98-dark) !important;
+}
+
+:root .sidebar .side-nav .active {
+  background: var(--w98-navy) !important;
+  color: #fff !important;
+  border-left: none !important;
+  box-shadow: inset 1px 1px 0 #000 !important;
+}
+
+:root .panel {
+  background: var(--w98-face) !important;
+  border: 2px solid !important;
+  border-color: var(--w98-light) var(--w98-darker) var(--w98-darker) var(--w98-light) !important;
+  border-radius: 0 !important;
+  box-shadow: inset 1px 1px 0 var(--w98-white), inset -1px -1px 0 var(--w98-dark) !important;
+}
+
+:root .panel-heading {
+  background: var(--w98-navy) !important;
+  color: #fff !important;
+  border: none !important;
+  border-bottom: 1px solid var(--w98-darker) !important;
+  border-radius: 0 !important;
+  font-weight: 700 !important;
+}
+
+:root .button {
+  background: var(--w98-face) !important;
+  border: 2px solid !important;
+  border-color: var(--w98-white) var(--w98-darker) var(--w98-darker) var(--w98-white) !important;
+  border-radius: 0 !important;
+  color: #000 !important;
+  box-shadow: inset 1px 1px 0 var(--w98-light), inset -1px -1px 0 var(--w98-dark) !important;
+  text-shadow: none !important;
+  transition: none !important;
+}
+
+:root .button:hover { background: var(--w98-face) !important; }
+
+:root .button:active {
+  border-color: var(--w98-darker) var(--w98-white) var(--w98-white) var(--w98-darker) !important;
+  box-shadow: inset 1px 1px 0 var(--w98-dark) !important;
+}
+
+:root .button.primary {
+  background: var(--w98-face) !important;
+  border-color: var(--w98-white) var(--w98-darker) var(--w98-darker) var(--w98-white) !important;
+  color: #000 !important;
+  font-weight: 700 !important;
+}
+
+:root input:not([type="checkbox"]):not([type="radio"]),
+:root textarea,
+:root select {
+  background: #fff !important;
+  color: #000 !important;
+  border: 2px solid !important;
+  border-color: var(--w98-darker) var(--w98-light) var(--w98-light) var(--w98-darker) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+:root input:focus,
+:root textarea:focus { outline: 1px dotted #000 !important; outline-offset: -4px !important; }
+
+:root input::placeholder,
+:root textarea::placeholder { color: var(--w98-dark) !important; }
+
+:root a { color: var(--w98-navy) !important; text-decoration: underline !important; }
+:root a:hover { color: #0000c0 !important; }
+
+:root ::selection { background: var(--w98-navy) !important; color: #fff !important; }
+
+:root ::-webkit-scrollbar { width: 16px; height: 16px; }
+:root ::-webkit-scrollbar-track { background: #c0c0c0 !important; }
+:root ::-webkit-scrollbar-thumb {
+  background: var(--w98-face) !important;
+  border: 2px solid !important;
+  border-color: var(--w98-white) var(--w98-darker) var(--w98-darker) var(--w98-white) !important;
+  border-radius: 0 !important;
+}
+
+:root .site-footer {
+  background: var(--w98-face) !important;
+  border-top: 2px solid !important;
+  border-color: var(--w98-white) var(--w98-dark) var(--w98-dark) var(--w98-white) !important;
+}
+:root .site-footer a { color: var(--w98-navy) !important; }
+
+:root .panel-heading,
+:root .panel-heading a,
+:root .panel-heading .text-button,
+:root .panel-heading button,
+:root .sidebar .side-nav .active,
+:root .sidebar .side-nav .active a,
+:root .site-header a,
+:root .site-header .wordmark {
+  color: #fff !important;
+  text-shadow: none !important;
+}
+
+:root .panel-heading a:hover,
+:root .panel-heading .text-button:hover,
+:root .site-header a:hover {
+  color: #ffff00 !important;
+}
+
+:root .panel-heading .button,
+:root .panel-heading .button:hover {
+  background: var(--w98-face) !important;
+  color: #000 !important;
+}
+
+:root .text-button {
+  color: var(--w98-navy) !important;
+}
+
+:root a:hover {
+  color: #0000c0 !important;
+}
+
+:root .site-header button,
+:root .site-header .notification-trigger,
+:root .site-header .header-account,
+:root .site-header .header-account a,
+:root .site-header .header-account button,
+:root .site-header .route-back,
+:root .site-header .mobile-menu-trigger,
+:root .site-header .notification-header-action {
+  color: #fff !important;
+  background: transparent !important;
+  border-color: transparent !important;
+  text-shadow: none !important;
+}
+
+:root .site-header button svg,
+:root .site-header a svg {
+  color: #fff !important;
+}
+
+:root .site-header button:hover,
+:root .site-header .header-account a:hover,
+:root .site-header .header-account button:hover,
+:root .site-header .route-back:hover {
+  color: #ffff00 !important;
+}
+
+:root .focused-comment,
+:root .comment:target,
+:root .comment:target .comment-body,
+:root .focused-comment *,
+:root .comment:target * {
+  color: #fff !important;
+}
+
+:root .focused-comment a,
+:root .comment:target a {
+  color: #ffff00 !important;
+}
+
+:root .notification-unread,
+:root .notification-unread * {
+  color: #fff !important;
+}
+
+:root .message-mention {
+  background: var(--w98-navy) !important;
+  color: #fff !important;
+}
+
+:root .text-button:active {
+  color: #fff !important;
+}
+
+:root .site-header .notification-trigger.has-unread,
+:root .site-header .notification-trigger.has-unread svg {
+  color: #fff !important;
+}
+
+:root .site-header .notification-trigger:hover,
+:root .site-header .notification-trigger[aria-expanded="true"] {
+  background: transparent !important;
+  border-color: transparent !important;
+  color: #ffff00 !important;
+}
+
+:root .notification-summary {
+  background: var(--w98-face) !important;
+  color: #000 !important;
+}
+
+:root .notification-header-action {
+  color: #000 !important;
+}
+
+:root .access-links a {
+  color: #fff !important;
+  font-weight: 700 !important;
+  text-decoration: underline !important;
+}
+
+:root .access-links a:hover {
+  color: #ffff00 !important;
+}
+
+:root body > .site-wrap > .site-body > .access-page > .access-links a,
+:root .access-page > * > a:not(.button) {
+  color: #fff !important;
+}
+
+:root .side-nav a:hover,
+:root .sidebar .side-nav a:hover {
+  background: #a8b8e0 !important;
+  color: #000 !important;
+}
+
+:root .focused-comment,
+:root .comment:target {
+  background: var(--w98-navy) !important;
+}
+
+:root .notification-unread {
+  background: var(--w98-navy) !important;
+}
+
+:root .message-mention {
+  background: var(--w98-navy) !important;
+  color: #fff !important;
+}
+
+:root .text-button:active {
+  background: var(--w98-navy) !important;
+  color: #fff !important;
+}
+
+:root .audio-player :hover,
+:root .audio-track:hover,
+:root .audio-stats:hover,
+:root .audio-player button:hover,
+:root .post a:hover {
+  background-color: #dfdfdf !important;
+  color: var(--w98-navy) !important;
+}
+
+:root .post a:hover,
+:root .comment a:hover {
+  color: #0000c0 !important;
+  background: transparent !important;
+}
+}
