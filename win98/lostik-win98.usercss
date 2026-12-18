@@ -1,13 +1,12 @@
 /* ==UserStyle==
 @name           lostik.net — Windows 98
 @namespace      github.com/openstyles/stylus
-@version        1.4.1
+@version        1.4.2
 @description    Windows 98 theme for lostik.net (не применяется на /u/ профилях)
 @author         kaifkol
 ==/UserStyle== */
 
 @-moz-document regexp("^https://lostik\\.net/(?!u(/|$)).*$") {
-
 :root {
   --w98-face: #c0c0c0;
   --w98-light: #dfdfdf;
@@ -334,5 +333,35 @@
 :root .comment a:hover {
   color: #0000c0 !important;
   background: transparent !important;
+}
+
+:root .code-block,
+:root pre {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: 2px solid !important;
+  border-color: var(--w98-darker) var(--w98-light) var(--w98-light) var(--w98-darker) !important;
+}
+
+:root .code-block code,
+:root pre code {
+  color: #000000 !important;
+}
+
+:root .code-language {
+  background: var(--w98-face) !important;
+  color: #000000 !important;
+  border-bottom: 1px solid var(--w98-dark) !important;
+}
+
+:root .inline-code {
+  background: var(--w98-face) !important;
+  color: #000000 !important;
+  border: 1px solid var(--w98-dark) !important;
+}
+
+:root .wall-video {
+  background: #000000 !important;
+  color: #ffffff !important;
 }
 }
