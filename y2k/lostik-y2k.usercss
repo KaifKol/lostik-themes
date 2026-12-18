@@ -4,6 +4,8 @@
 @version        2.3.2
 @description    Y2K Web 2002 theme for lostik.net (не применяется на /u/ профилях)
 @author         kaifkol
+@updateURL      https://raw.githubusercontent.com/KaifKol/lostik-themes/main/y2k/lostik-y2k.usercss
+@homepageURL    https://github.com/KaifKol/lostik-themes
 ==/UserStyle== */
 
 @-moz-document regexp("^https://lostik\\.net/(?!u(/|$)).*$") {

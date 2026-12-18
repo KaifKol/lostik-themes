@@ -4,6 +4,8 @@
 @version        1.4.2
 @description    Windows 98 theme for lostik.net (не применяется на /u/ профилях)
 @author         kaifkol
+@updateURL      https://raw.githubusercontent.com/KaifKol/lostik-themes/main/win98/lostik-win98.usercss
+@homepageURL    https://github.com/KaifKol/lostik-themes
 ==/UserStyle== */
 
 @-moz-document regexp("^https://lostik\\.net/(?!u(/|$)).*$") {

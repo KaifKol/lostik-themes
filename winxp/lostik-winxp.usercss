@@ -4,6 +4,8 @@
 @version        1.5.1
 @description    Windows XP theme for lostik.net (не применяется на /u/ профилях)
 @author         kaifkol
+@updateURL      https://raw.githubusercontent.com/KaifKol/lostik-themes/main/winxp/lostik-winxp.usercss
+@homepageURL    https://github.com/KaifKol/lostik-themes
 ==/UserStyle== */
 
 @-moz-document regexp("^https://lostik\\.net/(?!u(/|$)).*$") {

@@ -4,6 +4,8 @@
 @version        1.1.2
 @description    Aero Glass theme for lostik.net (не применяется на /u/ профилях)
 @author         kaifkol
+@updateURL      https://raw.githubusercontent.com/KaifKol/lostik-themes/main/aero/lostik-aero.usercss
+@homepageURL    https://github.com/KaifKol/lostik-themes
 ==/UserStyle== */
 
 @-moz-document regexp("^https://lostik\\.net/(?!u(/|$)).*$") {
